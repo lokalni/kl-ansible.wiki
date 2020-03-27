@@ -6,6 +6,8 @@ Copy & paste the following command (this is **one** line):
 
 # Information you have to send us after deployment
 
+Please make sure to send it in the following format (it will make our lives easier):
+
 `sponsor=your_name sponsor_url=http://your_page.pl region=voivodeship ansible_ssh_host=ip.add.re.ss`
 
 Example:
