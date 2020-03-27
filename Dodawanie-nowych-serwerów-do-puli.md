@@ -15,7 +15,7 @@ Prosimy o trzymanie się poniższego formatu, bo to nam ułatwi życie:
 
 `sponsor=twoja_nazwa sponsor_url=http://twoja_strona.pl region=województwo ansible_ssh_host=ad.re.s.ip`
 
-Example:
+Przykład:
 
 `sponsor=fenio sponsor_url=http://fenski.pl region=slaskie ansible_ssh_host=1.2.3.4`
 `sponsor=fenio sponsor_url=http://fenski.pl region=slaskie ansible_ssh_host=1.2.3.6 # drugi serwer`
